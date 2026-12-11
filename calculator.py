@@ -1,14 +1,15 @@
-def calculate_total(price, quantity):
-    if price < 0:
-        return 0
-
-    return price * quantity
+def get_user_email(user):
+    return user["email"]
 
 
-def calculate_discount(total, discount):
-    return total - (total * discount / 100)
+def calculate_average(marks):
+    total = sum(marks)
+    return total / len(marks)
 
 
-# Test
-print(calculate_total(100, 2))
-print(calculate_discount(200, 10))
+def is_adult(age):
+    return age >= 18
+
+
+def get_user_name(user):
+    return user["name"].upper()
